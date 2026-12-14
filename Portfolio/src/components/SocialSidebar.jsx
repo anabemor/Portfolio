@@ -7,7 +7,7 @@ import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 export default function SocialSidebar() {
   const links = [
     { icon: <FaGithub />, href: "https://github.com/anabemor" },
-    { icon: <FaLinkedin />, href: "https://linkedin.com/in/ana-bel%C3%A9n-moreno-420239198/" },
+    { icon: <FaLinkedin />, href: "https://www.linkedin.com/in/ana-bemor-420239198/" },
     { icon: <FaEnvelope />, href: "mailto:anamorenodevelop@gmail.com" },
   ];
 
