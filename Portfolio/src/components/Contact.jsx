@@ -19,7 +19,7 @@ const contacts = [
   {
     name: "LinkedIn",
     icon: linkedinIcon,
-    url: "https://www.linkedin.com/in/ana-bel%C3%A9n-moreno-420239198/",
+    url: "https://www.linkedin.com/in/ana-bemor-420239198/",
   },
 ];
 
